@@ -1,0 +1,10 @@
+{
+  "name": "EasyEspNow",
+  "version": "1.0.0",
+  "description": "Minimal ESP-NOW wrapper for MicroPython on ESP32 / ESP8266",
+  "author": "Asdqq12316",
+  "license": "MIT",
+  "urls": [
+    ["een.py", "een.py"]
+  ]
+}
