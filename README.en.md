@@ -244,6 +244,10 @@ print(e._has_irq)       # True: interrupt available; False: call poll()
 - ESP32: firmware-provided `espnow` module, `irq()` available
 - ESP8266: firmware-provided `espnow` module (included in recent MicroPython builds), receives via `poll()`
 
+## Keywords
+
+ESP-NOW, espnow, ESP32 ESP-NOW, ESP8266 ESP-NOW, MicroPython wireless, peer-to-peer, callback, mip
+
 ## License
 
 MIT

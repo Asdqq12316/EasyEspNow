@@ -276,6 +276,10 @@ print(e._has_irq)       # True = 有 irq；False = 需要 poll
 - ESP32：使用固件自带的 `espnow` 模块，`irq()` 可用
 - ESP8266：使用固件自带的 `espnow` 模块（较新的 MicroPython 固件已包含），通过 `poll()` 接收
 
+## 关键词
+
+ESP-NOW、espnow、ESP32 ESP-NOW、ESP8266 ESP-NOW、MicroPython 无线通信、ESP32 点对点通信、字符串收发、接收回调、mip 安装
+
 ## 许可
 
 MIT
